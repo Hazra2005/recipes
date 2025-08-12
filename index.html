@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recipe Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 id="title">Recipe Finder</h1>
+    <button id="langToggle" class="lang-btn">বাংলা</button>
+    <p id="subtitle" class="subtitle">Search recipes from TheMealDB (free API)</p>
+    <div class="filter-row">
+      <select id="categoryFilter"><option value="">All Categories</option></select>
+      <select id="areaFilter"><option value="">All Areas</option></select>
+      <select id="ingredientFilter"><option value="">All Ingredients</option></select>
+    </div>
+    <div class="search-row">
+      <input id="searchInput" placeholder="Search recipe by name... (e.g. Arrabiata)" />
+      <button id="searchBtn">Search</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="results" class="grid"></section>
+    <div id="empty" class="empty">Search for a recipe to get started 🍳</div>
+  </main>
+
+  <!-- Modal for details -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <a href="https://hazra2005.github.io/Portfolio/" target="_blank">Developed By Anusankar</a>
+      <small>| Powered By <a href="https://www.themealdb.com" target="_blank">TheMealDB</a></small>
+    </div>
+   <div class="footer-logos">
+  <a href="https://wb.gov.in/" target="_blank">
+    <img src="Wb.png" alt="West Bengal IT Cell" />
+  </a>
+  <a href="https://udyamregistration.gov.in/" target="_blank">
+    <img src="site_logo.svg" alt="Udyam Registration" />
+  </a>
+  <a href="https://msme.gov.in/" target="_blank">
+    <img src="Msme.png" alt="MSME" />
+  </a>
+</div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
